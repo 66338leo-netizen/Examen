@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Dialog</class>
+ <widget class="QDialog" name="Dialog">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>340</width>
+    <height>260</height>
+   </rect>
+  </property>
+
+  <property name="windowTitle">
+   <string>Área Rectángulo</string>
+  </property>
+
+  <property name="styleSheet">
+   <string notr="true">QDialog {
+    background-color: #181818;
+    border: 1px solid #2E2E2E;
+}
+
+QLabel {
+    color: #FFFFFF;
+    background: transparent;
+}
+
+QLineEdit {
+    background-color: #222222;
+    color: white;
+    border: 1px solid #3A3A3A;
+    border-radius: 5px;
+    padding: 5px;
+}
+
+QPushButton {
+    background-color: #2D2D2D;
+    color: white;
+    border: 1px solid #404040;
+    border-radius: 6px;
+    padding: 6px 12px;
+}
+
+QPushButton:hover {
+    background-color: #3A3A3A;
+}
+
+QPushButton:pressed {
+    background-color: #252525;
+}</string>
+  </property>
+
+  <widget class="QLabel" name="label">
+   <property name="geometry">
+    <rect>
+     <x>20</x>
+     <y>20</y>
+     <width>300</width>
+     <height>30</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <pointsize>15</pointsize>
+     <bold>true</bold>
+    </font>
+   </property>
+   <property name="text">
+    <string>Área Rectángulo</string>
+   </property>
+   <property name="alignment">
+    <set>Qt::AlignCenter</set>
+   </property>
+  </widget>
+
+  <widget class="QLabel" name="label_3">
+   <property name="geometry">
+    <rect>
+     <x>45</x>
+     <y>75</y>
+     <width>40</width>
+     <height>30</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Base</string>
+   </property>
+  </widget>
+
+  <widget class="QLineEdit" name="tex1">
+   <property name="geometry">
+    <rect>
+     <x>85</x>
+     <y>75</y>
+     <width>80</width>
+     <height>30</height>
+    </rect>
+   </property>
+  </widget>
+
+  <widget class="QLabel" name="label_2">
+   <property name="geometry">
+    <rect>
+     <x>175</x>
+     <y>75</y>
+     <width>45</width>
+     <height>30</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Altura</string>
+   </property>
+  </widget>
+
+  <widget class="QLineEdit" name="tex2">
+   <property name="geometry">
+    <rect>
+     <x>225</x>
+     <y>75</y>
+     <width>80</width>
+     <height>30</height>
+    </rect>
+   </property>
+  </widget>
+
+  <widget class="QPushButton" name="but">
+   <property name="geometry">
+    <rect>
+     <x>120</x>
+     <y>120</y>
+     <width>100</width>
+     <height>35</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Calcular</string>
+   </property>
+  </widget>
+
+  <widget class="QLabel" name="label_4">
+   <property name="geometry">
+    <rect>
+     <x>55</x>
+     <y>175</y>
+     <width>70</width>
+     <height>25</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Resultado</string>
+   </property>
+  </widget>
+
+  <widget class="QLineEdit" name="res">
+   <property name="geometry">
+    <rect>
+     <x>125</x>
+     <y>170</y>
+     <width>160</width>
+     <height>35</height>
+    </rect>
+   </property>
+   <property name="readOnly">
+    <bool>true</bool>
+   </property>
+  </widget>
+
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
